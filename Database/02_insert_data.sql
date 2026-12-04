@@ -1,4 +1,4 @@
--- Synthetic demo data for CASE 06. Run after 01_create_tables.sql.
+
 INSERT INTO branches (branch_name, city, address, phone, opened_date) VALUES
 ('Central Branch','Almaty','Dostyk Ave 10','+77270000001','2015-01-10'),
 ('Astana Branch','Astana','Mangilik El 20','+77170000002','2016-03-15'),
