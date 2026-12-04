@@ -1,5 +1,4 @@
 -- CASE 06: BANKING MANAGEMENT SYSTEM
--- PostgreSQL DDL. Алдымен banking_management деректер қорын pgAdmin-де ашыңыз.
 
 CREATE TABLE branches (
     branch_id SERIAL PRIMARY KEY,
