@@ -1,4 +1,3 @@
--- Additional indexes and integrity constraints
 CREATE INDEX idx_clients_city ON clients(city);
 CREATE INDEX idx_accounts_client ON accounts(client_id);
 CREATE INDEX idx_transactions_date ON transactions(transaction_date);
